@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LookIN Peluquería — Corte, color y tratamientos en un espacio moderno. Reserva tu cita por teléfono o WhatsApp.">
+  <title>LookIN · Peluquería & Estilismo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#reservar">Ir a reservar</a>
+
+  <header class="header" id="inicio">
+    <nav class="nav container" aria-label="Principal">
+      <a href="#inicio" class="logo" aria-label="LookIN inicio">
+        <span class="logo-mark">Look</span><span class="logo-accent">IN</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#reservar" class="nav-cta">Reservar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Peluquería & estilismo · Madrid</p>
+          <h1>Tu mejor versión empieza en <em>LookIN</em></h1>
+          <p class="hero-lead">
+            Un espacio acogedor donde corte, color y cuidado capilar se unen con atención personalizada y resultados que perduran.
+          </p>
+          <div class="hero-actions">
+            <a href="#reservar" class="btn btn-primary">Reservar cita</a>
+            <a href="#servicios" class="btn btn-ghost">Ver servicios</a>
+          </div>
+          <ul class="hero-trust" aria-label="Destacados">
+            <li><strong>+8</strong> años de experiencia</li>
+            <li><strong>4.9</strong> valoración media</li>
+            <li><strong>100%</strong> productos profesionales</li>
+          </ul>
+        </div>
+        <figure class="hero-visual reveal reveal-delay">
+          <img
+            src="images/hero.jpg"
+            alt="Salón LookIN, zona de trabajo con sillones y espejos iluminados"
+            width="900"
+            height="1100"
+            loading="eager"
+            fetchpriority="high"
+          >
+          <figcaption class="hero-badge">
+            <span>Abierto hoy</span>
+            <strong>10:00 – 20:00</strong>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Descubre</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </div>
+    </section>
+
+    <section class="section servicios" id="servicios">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Servicios</p>
+          <h2>Todo lo que tu cabello necesita</h2>
+          <p>Tratamientos a medida con técnicas actuales y asesoramiento honesto sobre lo que mejor te sienta.</p>
+        </header>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">✂</div>
+            <h3>Corte & peinado</h3>
+            <p>Cortes de precisión, brushing y peinados para el día a día o eventos especiales.</p>
+            <span class="service-price">desde 28 €</span>
+          </article>
+          <article class="service-card reveal reveal-delay">
+            <div class="service-icon" aria-hidden="true">◐</div>
+            <h3>Coloración</h3>
+            <p>Balayage, mechas, tinte global y raíces con fórmulas que respetan tu cabello.</p>
+            <span class="service-price">desde 55 €</span>
+          </article>
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-icon" aria-hidden="true">✦</div>
+            <h3>Tratamientos</h3>
+            <p>Hidratación, keratina, botox capilar y recuperación para brillo y suavidad.</p>
+            <span class="service-price">desde 35 €</span>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">☀</div>
+            <h3>Estilismo eventos</h3>
+            <p>Recogidos, ondas y maquillaje ligero para bodas, graduaciones y sesiones.</p>
+            <span class="service-price">desde 65 €</span>
+          </article>
+        </div>
+        <p class="services-note reveal">* Precios orientativos. Consulta en salón o por teléfono según largo y complejidad.</p>
+      </div>
+    </section>
+
+    <section class="section nosotros" id="nosotros">
+      <div class="container nosotros-grid">
+        <div class="nosotros-media reveal">
+          <img
+            src="images/nosotros.jpg"
+            alt="Interior de LookIN, sillones y espejos con luz cálida"
+            width="800"
+            height="600"
+            loading="lazy"
+          >
+        </div>
+        <div class="nosotros-content reveal reveal-delay">
+          <p class="eyebrow">Nosotros</p>
+          <h2>Más que una peluquería, un rincón para cuidarte</h2>
+          <p>
+            En LookIN creemos que cada visita debe sentirse relajada y personal. Nuestro equipo combina formación continua con un trato cercano para que salgas sintiéndote tú — solo que mejor.
+          </p>
+          <ul class="nosotros-list">
+            <li>Consulta gratuita en color y cambios de look</li>
+            <li>Productos sin sulfatos disponibles en tienda</li>
+            <li>Ambiente inclusivo y pet-friendly los sábados</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section galeria" id="galeria">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Galería</p>
+          <h2>Resultados que hablan solos</h2>
+        </header>
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal"><img src="images/galeria-1.jpg" alt="Cliente con corte y peinado terminado en el salón" loading="lazy" width="600" height="750"></figure>
+          <figure class="gallery-item reveal reveal-delay"><img src="images/galeria-2.jpg" alt="Mechas balayage en cabello largo" loading="lazy" width="600" height="750"></figure>
+          <figure class="gallery-item reveal reveal-delay-2"><img src="images/galeria-3.jpg" alt="Peinado con volumen y ondas suaves" loading="lazy" width="600" height="750"></figure>
+          <figure class="gallery-item reveal"><img src="images/galeria-4.jpg" alt="Estilista aplicando tratamiento capilar" loading="lazy" width="600" height="750"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonios">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Opiniones</p>
+          <h2>Lo que dicen nuestras clientas</h2>
+        </header>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial reveal">
+            <p>«Salí con el color exacto que quería. Me explicaron el mantenimiento y el ambiente es súper agradable.»</p>
+            <footer>— Laura M.</footer>
+          </blockquote>
+          <blockquote class="testimonial reveal reveal-delay">
+            <p>«El mejor corte que he tenido en años. Rápidos, profesionales y sin prisas. Ya tengo mi cita fija.»</p>
+            <footer>— Carmen R.</footer>
+          </blockquote>
+          <blockquote class="testimonial reveal reveal-delay-2">
+            <p>«Fui para un recogido de boda y quedó impecable. Se nota que saben de estilismo de verdad.»</p>
+            <footer>— Elena V.</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contacto" id="contacto">
+      <div class="container contacto-grid">
+        <div class="contacto-info reveal">
+          <p class="eyebrow">Contacto</p>
+          <h2>Visítanos o reserva en un minuto</h2>
+          <address>
+            <p>
+              <strong>Dirección</strong><br>
+              Calle del Estilo, 24<br>
+              28004 Madrid, España
+            </p>
+            <p>
+              <strong>Teléfono reservas</strong><br>
+              <a href="tel:+34912345678" class="text-link">+34 912 345 678</a>
+            </p>
+            <p>
+              <strong>Horario</strong><br>
+              Lun – Vie: 10:00 – 20:00<br>
+              Sáb: 10:00 – 14:00<br>
+              Dom: cerrado
+            </p>
+          </address>
+          <div class="contacto-actions">
+            <a href="tel:+34912345678" class="btn btn-primary">Llamar ahora</a>
+            <a href="https://wa.me/34912345678?text=Hola%2C%20quiero%20reservar%20cita%20en%20LookIN" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          </div>
+        </div>
+        <div class="contacto-map reveal reveal-delay">
+          <iframe
+            title="Ubicación de LookIN en Madrid"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-3.703%2C40.420%2C-3.690%2C40.430&layer=mapnik&marker=40.425%2C-3.6965"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <a class="map-link" href="https://www.google.com/maps/search/Calle+del+Estilo+24+Madrid" target="_blank" rel="noopener noreferrer">Abrir en Google Maps →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reservar" id="reservar">
+      <div class="container reservar-box reveal">
+        <h2>¿Lista para tu nuevo look?</h2>
+        <p>Llámanos o escríbenos por WhatsApp. Te confirmamos día y hora al momento.</p>
+        <div class="reservar-actions">
+          <a href="tel:+34912345678" class="btn btn-light btn-lg">912 345 678</a>
+          <a href="https://wa.me/34912345678?text=Hola%2C%20quiero%20reservar%20cita%20en%20LookIN" class="btn btn-outline-light btn-lg" target="_blank" rel="noopener noreferrer">Reservar por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#inicio" class="logo logo-footer">
+        <span class="logo-mark">Look</span><span class="logo-accent">IN</span>
+      </a>
+      <p class="footer-copy">© 2026 LookIN Peluquería. Proyecto demostrativo.</p>
+      <ul class="footer-social" aria-label="Redes sociales">
+        <li><a href="#" aria-label="Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="Facebook">Facebook</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <a href="#reservar" class="fab-reservar" aria-label="Reservar cita">Reservar</a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
